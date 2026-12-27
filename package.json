@@ -42,7 +42,7 @@
     "url": "git+https://github.com/masaori/zod-to-entity-definitions.git"
   },
   "publishConfig": {
-    "registry": "https://registry.npmjs.org",
+    "registry": "https://registry.npmjs.org/",
     "access": "public"
   },
   "peerDependencies": {
